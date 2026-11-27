@@ -1,0 +1,22 @@
+pkgbase = cros-fdo-bridges
+	pkgdesc = Reverse D-Bus cross-implementation bridges: ChromeOS to FreeDesktop (UDisks2, UPower, NetworkManager)
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/neo-lacros/cros-fdo-bridges
+	arch = x86_64
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = dbus
+	makedepends = gcc
+	makedepends = git
+	makedepends = make
+	makedepends = pkgconf
+	depends = dbus
+	source = cros-fdo-bridges::git+https://github.com/neo-lacros/cros-fdo-bridges.git#tag=v${pkgver}
+	sha256sums = SKIP
+
+pkgname = cros-fdo-bridge-disks
+
+pkgname = cros-fdo-bridge-power
+
+pkgname = cros-fdo-bridge-shill
