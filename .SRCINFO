@@ -12,7 +12,7 @@ pkgbase = cros-fdo-bridges
 	makedepends = make
 	makedepends = pkgconf
 	depends = dbus
-	source = cros-fdo-bridges::git+https://github.com/neo-lacros/cros-fdo-bridges.git#tag=v${pkgver}
+	source = cros-fdo-bridges::git+https://github.com/neo-lacros/cros-fdo-bridges.git#tag=v1.0.0
 	sha256sums = SKIP
 
 pkgname = cros-fdo-bridge-disks

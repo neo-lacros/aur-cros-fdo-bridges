@@ -11,7 +11,7 @@ license=('Apache-2.0')
 depends=('dbus')
 makedepends=('dbus' 'gcc' 'git' 'make' 'pkgconf')
 source=(
-  'cros-fdo-bridges::git+https://github.com/neo-lacros/cros-fdo-bridges.git#tag=v${pkgver}'
+  "cros-fdo-bridges::git+https://github.com/neo-lacros/cros-fdo-bridges.git#tag=v${pkgver}"
 )
 sha256sums=('SKIP')
 
